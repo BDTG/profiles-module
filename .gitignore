@@ -1,0 +1,10 @@
+bin/
+obj/
+*.user
+*.suo
+*.dll
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+*.log
+.vs/
